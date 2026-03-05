@@ -6,7 +6,7 @@
     "test": "test"
   },
   "scripts": {
-    "test": "mocha"
+    "test": "npx mocha"
   },
   "keywords": [],
   "author": "",
@@ -16,3 +16,4 @@
     "mocha": "^11.7.5"
   }
 }
+ 
